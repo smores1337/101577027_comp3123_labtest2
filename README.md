@@ -3,8 +3,9 @@
 A React weather app that shows the **current weather** and a **forecast** for any city in the world, using live data from the **OpenWeatherMap API**.
 
 - **Live app:** _add your Vercel URL here_
-- **Course:** COMP 3123 – Full Stack Development I, Lab Test 2
+- **Student:** Benz Stephen Farinas
 - **Student ID:** 101577027
+- **Course:** COMP 3123 – Full Stack Development I, Lab Test 2
 
 ---
 

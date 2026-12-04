@@ -137,7 +137,7 @@ export default function App() {
         <a href="https://openweathermap.org/" target="_blank" rel="noreferrer">
           OpenWeatherMap
         </a>{' '}
-        · COMP3123 Lab Test 2 · 101577027
+        · COMP3123 Lab Test 2 · Benz Stephen Farinas (101577027)
       </footer>
     </div>
   );
